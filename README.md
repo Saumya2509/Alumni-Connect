@@ -1,12 +1,49 @@
-# React + Vite
+# 🎓 Alumni Connect
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern **web platform** for college alumni to connect, share journeys, and build a lifelong network.  
+Deployed live with React + Vite and powered by intuitive UI, real-time interactions, and secure auth.
 
-Currently, two official plugins are available:
+🔗 **Live Demo:** https://alumni-connect-rust.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## 🚀 Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+✨ **User Registration & Login**  
+🔗 **Create & update profiles**  
+🗣️ **Post updates and achievements**  
+📌 **Search & connect with alumni**  
+💬 **Send messages/chats (if enabled)**  
+📅 **Event announcements & participation**  
+📁 **Filter by batch, department & location**
+
+---
+
+## 🛠️ Tech Stack
+
+| Layer | Technology |
+|-------|------------|
+| Frontend | ⚛️ React + Vite |
+| Backend | 🔐 [Your backend tech — Express / Node / Python] |
+| Database | 🗄️ [Your database — Firebase / MongoDB / SQL] |
+| Deployment | 🚀 Vercel |
+| API | 🌐 REST / GraphQL |
+
+---
+
+## 🧭 How It Works
+
+1. User lands on the homepage  
+2. New users **sign up**
+3. Existing users **log in**
+4. Users create/edit profile
+5. Search & connect with other alumni
+6. Post status updates, achievements & events
+
+---
+
+## 📦 Setup & Installation
+
+**Clone the repository**
+```bash
+git clone https://github.com/USERNAME/alumni-connect.git
