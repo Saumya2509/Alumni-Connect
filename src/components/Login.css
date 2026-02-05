@@ -1,0 +1,19 @@
+.container{
+    background-color: #e4e4e4;
+ 
+    width: 60vw;
+    height: 75vh;
+    position: relative;
+    top:15vh;
+    border-radius: 10px;
+    filter: blur(5px);
+    filter: opacity(0.9);
+    box-shadow: 105px 108px 100px 105px rgba(43, 49, 138, 0.37);
+    fill-opacity: calc(0.9);
+    
+}
+.main{
+    position: relative;
+    top:17vh;
+    
+}

@@ -1,0 +1,15 @@
+.left{
+    background-color: rgb(178, 255, 255);
+    width: 15vw;
+    height: 100vh;
+    
+}
+.cont{
+    background-color: rgb(236, 236, 236);
+    width: 82vw;
+    height: 60vh;
+    position: relative;
+    left: 34vh;
+    bottom: 25vh;
+    border-radius: 10px;
+}
